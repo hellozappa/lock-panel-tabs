@@ -1,0 +1,9 @@
+{
+  "id": "lock-panel-tabs",
+  "name": "Lock Panel Tabs",
+  "version": "1.1.0",
+  "minAppVersion": "1.13.7",
+  "description": "Protects left and right sidebar tabs from the Close current tab command.",
+  "author": "Chris Zappa",
+  "isDesktopOnly": true
+}
